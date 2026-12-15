@@ -60,7 +60,7 @@ Visit **[http://localhost:8000](http://localhost:8000)** (or `http://localhost:3
 ```powershell
 pytest tests --ignore=frontend
 ```
-All 24 unit & integration tests pass with 100% coverage.
+Runs the backend test suite under `tests/`.
 
 ---
 
